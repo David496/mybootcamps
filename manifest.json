@@ -1,0 +1,1274 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-13T00:57:03.963Z",
+  "site": {
+    "title": "MyBootcamps",
+    "tagline": "Mi biblioteca de aprendizaje",
+    "description": "Bootcamps generados con IA, organizados para aprender a mi ritmo: rutas claras, lecciones prácticas y progreso guardado en el navegador.",
+    "author": "",
+    "repo": ""
+  },
+  "bootcamps": [
+    {
+      "slug": "bootcamp-soporte-ti",
+      "dir": "bootcamp-soporte-ti",
+      "title": "Bootcamp Profesional de Soporte de TI, Asistencia de Sistemas y Administración de Infraestructura",
+      "description": "Repositorio de formación técnica · Versión 1.0 · Diciembre 2026",
+      "icon": "📘",
+      "color": "#61dafb",
+      "tags": [],
+      "order": null,
+      "readme": "README.md",
+      "readmeTitle": "Bootcamp Profesional de Soporte de TI, Asistencia de Sistemas y Administración de Infraestructura",
+      "lessonCount": 143,
+      "minutes": 1516,
+      "words": 287138,
+      "tree": [
+        {
+          "type": "folder",
+          "name": "Fundamentos ti",
+          "path": "01-fundamentos-ti",
+          "count": 5,
+          "minutes": 63,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 1 — El área de TI: funciones, organización y roles",
+              "path": "01-fundamentos-ti/01-area-ti-y-roles.md",
+              "minutes": 13,
+              "words": 2497
+            },
+            {
+              "type": "file",
+              "title": "Lección 2 — Soporte L1, L2, L3 y ciclo de vida de una incidencia",
+              "path": "01-fundamentos-ti/02-soporte-n1-n2-n3-y-ciclo-incidencias.md",
+              "minutes": 15,
+              "words": 2797
+            },
+            {
+              "type": "file",
+              "title": "Lección 3 — Servicios críticos, continuidad y ética profesional",
+              "path": "01-fundamentos-ti/03-servicios-criticos-continuidad-etica.md",
+              "minutes": 16,
+              "words": 2967
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 01 — Mesa de ayuda y ciclo de incidencias en Andes Soluciones",
+              "path": "01-fundamentos-ti/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1612
+            },
+            {
+              "type": "file",
+              "title": "Módulo 01 — Fundamentos de TI y soporte técnico",
+              "path": "01-fundamentos-ti/README.md",
+              "minutes": 11,
+              "words": 2174
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Hardware mantenimiento",
+          "path": "02-hardware-mantenimiento",
+          "count": 6,
+          "minutes": 77,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 1 — Arquitectura de computadoras y componentes",
+              "path": "02-hardware-mantenimiento/01-arquitectura-componentes.md",
+              "minutes": 14,
+              "words": 2691
+            },
+            {
+              "type": "file",
+              "title": "Lección 2 — Almacenamiento, BIOS/UEFI, energía y refrigeración",
+              "path": "02-hardware-mantenimiento/02-almacenamiento-bios-energia-refrigeracion.md",
+              "minutes": 15,
+              "words": 2845
+            },
+            {
+              "type": "file",
+              "title": "Lección 3 — Diagnóstico de hardware, POST y pruebas",
+              "path": "02-hardware-mantenimiento/03-diagnostico-hardware-post.md",
+              "minutes": 13,
+              "words": 2401
+            },
+            {
+              "type": "file",
+              "title": "Lección 4 — Mantenimiento preventivo, ensamble, ESD y documentación",
+              "path": "02-hardware-mantenimiento/04-mantenimiento-ensamble-esd.md",
+              "minutes": 13,
+              "words": 2385
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 02 — Diagnóstico y mantenimiento de una estación de trabajo",
+              "path": "02-hardware-mantenimiento/LABORATORIO.md",
+              "minutes": 10,
+              "words": 1974
+            },
+            {
+              "type": "file",
+              "title": "Módulo 02 — Hardware y mantenimiento de computadoras",
+              "path": "02-hardware-mantenimiento/README.md",
+              "minutes": 12,
+              "words": 2185
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Windows",
+          "path": "03-windows",
+          "count": 7,
+          "minutes": 73,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Instalación de Windows, particiones y controladores",
+              "path": "03-windows/01-instalacion-particiones-drivers.md",
+              "minutes": 13,
+              "words": 2481
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Usuarios, permisos, discos y dispositivos",
+              "path": "03-windows/02-usuarios-permisos-discos.md",
+              "minutes": 12,
+              "words": 2215
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Redes, recursos compartidos, impresoras y Escritorio remoto",
+              "path": "03-windows/03-redes-recursos-impresoras-remoto.md",
+              "minutes": 10,
+              "words": 1928
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — Arranque, recuperación y diagnóstico del sistema",
+              "path": "03-windows/04-arranque-recuperacion-diagnostico.md",
+              "minutes": 10,
+              "words": 1992
+            },
+            {
+              "type": "file",
+              "title": "Lección 05 — Herramientas, eventos, políticas y seguridad",
+              "path": "03-windows/05-herramientas-eventos-politicas-seguridad.md",
+              "minutes": 10,
+              "words": 1835
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 03 — Estación de trabajo Windows para Andes Soluciones",
+              "path": "03-windows/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1475
+            },
+            {
+              "type": "file",
+              "title": "Módulo 03 — Windows cliente: instalación, administración y soporte",
+              "path": "03-windows/README.md",
+              "minutes": 10,
+              "words": 1871
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Redes",
+          "path": "04-redes",
+          "count": 7,
+          "minutes": 87,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Fundamentos, modelo OSI/TCP-IP y Ethernet",
+              "path": "04-redes/01-fundamentos-osi-tcpip-ethernet.md",
+              "minutes": 14,
+              "words": 2640
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — IPv4, IPv6, subnetting y servicios de red",
+              "path": "04-redes/02-ipv4-ipv6-subnetting.md",
+              "minutes": 14,
+              "words": 2709
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Switches, VLAN, enrutamiento y NAT",
+              "path": "04-redes/03-switches-vlan-routing-nat.md",
+              "minutes": 14,
+              "words": 2679
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — Wi-Fi, cableado estructurado y seguridad",
+              "path": "04-redes/04-wifi-cableado-seguridad.md",
+              "minutes": 14,
+              "words": 2643
+            },
+            {
+              "type": "file",
+              "title": "Lección 05 — Diagnóstico de conectividad",
+              "path": "04-redes/05-diagnostico-conectividad.md",
+              "minutes": 11,
+              "words": 2054
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 04 — Implementación y diagnóstico de la red de Andes Soluciones",
+              "path": "04-redes/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1609
+            },
+            {
+              "type": "file",
+              "title": "Módulo 04 — Redes",
+              "path": "04-redes/README.md",
+              "minutes": 12,
+              "words": 2318
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Troubleshooting",
+          "path": "05-troubleshooting",
+          "count": 6,
+          "minutes": 56,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Metodología profesional de troubleshooting",
+              "path": "05-troubleshooting/01-metodologia-troubleshooting.md",
+              "minutes": 11,
+              "words": 2048
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Diagnóstico por dominio",
+              "path": "05-troubleshooting/02-diagnostico-por-dominio.md",
+              "minutes": 11,
+              "words": 2054
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Registros, herramientas y análisis",
+              "path": "05-troubleshooting/03-logs-herramientas-analisis.md",
+              "minutes": 9,
+              "words": 1684
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — Escalamiento, informes y gestión del conocimiento",
+              "path": "05-troubleshooting/04-escalamiento-informes-conocimiento.md",
+              "minutes": 9,
+              "words": 1757
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 05 — Cinco incidentes en Andes Soluciones",
+              "path": "05-troubleshooting/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1446
+            },
+            {
+              "type": "file",
+              "title": "Módulo 05 — Troubleshooting profesional y resolución de incidentes",
+              "path": "05-troubleshooting/README.md",
+              "minutes": 8,
+              "words": 1456
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Windows server",
+          "path": "06-windows-server",
+          "count": 5,
+          "minutes": 65,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Instalación y configuración inicial de Windows Server",
+              "path": "06-windows-server/01-instalacion-configuracion-inicial.md",
+              "minutes": 14,
+              "words": 2643
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Roles, servicios, almacenamiento y SMB",
+              "path": "06-windows-server/02-roles-servicios-almacenamiento-smb.md",
+              "minutes": 16,
+              "words": 3013
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Administración remota, seguridad y mantenimiento",
+              "path": "06-windows-server/03-administracion-remota-seguridad-mantenimiento.md",
+              "minutes": 15,
+              "words": 2768
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 06 — Servidor de archivos SRV-FS01",
+              "path": "06-windows-server/LABORATORIO.md",
+              "minutes": 9,
+              "words": 1668
+            },
+            {
+              "type": "file",
+              "title": "Módulo 06 — Windows Server: instalación, roles y administración",
+              "path": "06-windows-server/README.md",
+              "minutes": 11,
+              "words": 2095
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Active directory",
+          "path": "07-active-directory",
+          "count": 5,
+          "minutes": 58,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Conceptos de dominio, DNS y controladores de dominio",
+              "path": "07-active-directory/01-conceptos-dominio-dns-controladores.md",
+              "minutes": 13,
+              "words": 2548
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Usuarios, grupos, OU y ciclo de vida",
+              "path": "07-active-directory/02-usuarios-grupos-ou-ciclo-vida.md",
+              "minutes": 13,
+              "words": 2440
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — GPO, delegación, Kerberos y Entra ID",
+              "path": "07-active-directory/03-gpo-delegacion-kerberos-entra.md",
+              "minutes": 15,
+              "words": 2766
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 07 — Implementación de Active Directory en andes.local",
+              "path": "07-active-directory/LABORATORIO.md",
+              "minutes": 7,
+              "words": 1346
+            },
+            {
+              "type": "file",
+              "title": "Módulo 07 — Active Directory: identidad, dominio y políticas",
+              "path": "07-active-directory/README.md",
+              "minutes": 10,
+              "words": 1915
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Microsoft 365",
+          "path": "08-microsoft-365",
+          "count": 7,
+          "minutes": 87,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Administración de licencias y usuarios",
+              "path": "08-microsoft-365/01-administracion-licencias-usuarios.md",
+              "minutes": 14,
+              "words": 2724
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Exchange Online y Outlook",
+              "path": "08-microsoft-365/02-exchange-outlook.md",
+              "minutes": 13,
+              "words": 2405
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Teams, SharePoint y OneDrive",
+              "path": "08-microsoft-365/03-teams-sharepoint-onedrive.md",
+              "minutes": 13,
+              "words": 2423
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — Intune, Entra ID, MFA y seguridad",
+              "path": "08-microsoft-365/04-intune-entra-mfa-seguridad.md",
+              "minutes": 15,
+              "words": 2757
+            },
+            {
+              "type": "file",
+              "title": "Lección 05 — Incidencias comunes y escalamiento",
+              "path": "08-microsoft-365/05-incidencias-comunes.md",
+              "minutes": 12,
+              "words": 2368
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 08 — Administración integral de Microsoft 365",
+              "path": "08-microsoft-365/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1553
+            },
+            {
+              "type": "file",
+              "title": "Módulo 08 — Microsoft 365: administración y soporte",
+              "path": "08-microsoft-365/README.md",
+              "minutes": 12,
+              "words": 2336
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Linux",
+          "path": "09-linux",
+          "count": 6,
+          "minutes": 65,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Fundamentos de Linux, terminal, FHS y comandos",
+              "path": "09-linux/01-fundamentos-terminal-fhs-comandos.md",
+              "minutes": 13,
+              "words": 2469
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Usuarios, permisos, procesos y servicios",
+              "path": "09-linux/02-usuarios-permisos-procesos-servicios.md",
+              "minutes": 12,
+              "words": 2348
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Paquetes, discos y red",
+              "path": "09-linux/03-paquetes-discos-red.md",
+              "minutes": 11,
+              "words": 2060
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — SSH, firewall, logs, cron y Bash",
+              "path": "09-linux/04-ssh-firewall-logs-cron-bash.md",
+              "minutes": 11,
+              "words": 2132
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 09 — Servidor Linux integrado para Andes Soluciones S.A.C.",
+              "path": "09-linux/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1565
+            },
+            {
+              "type": "file",
+              "title": "Módulo 09 — Linux para soporte técnico",
+              "path": "09-linux/README.md",
+              "minutes": 10,
+              "words": 1874
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Impresoras perifericos",
+          "path": "10-impresoras-perifericos",
+          "count": 5,
+          "minutes": 58,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Tecnologías, componentes y mantenimiento",
+              "path": "10-impresoras-perifericos/01-tecnologias-componentes-mantenimiento.md",
+              "minutes": 14,
+              "words": 2581
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Instalación, red y spooler",
+              "path": "10-impresoras-perifericos/02-instalacion-red-spooler.md",
+              "minutes": 12,
+              "words": 2187
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Diagnóstico, escaneo y periféricos",
+              "path": "10-impresoras-perifericos/03-diagnostico-escaneo-perifericos.md",
+              "minutes": 13,
+              "words": 2511
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 10 — Impresoras de red, colas y digitalización",
+              "path": "10-impresoras-perifericos/LABORATORIO.md",
+              "minutes": 9,
+              "words": 1633
+            },
+            {
+              "type": "file",
+              "title": "Módulo 10 — Impresoras y periféricos",
+              "path": "10-impresoras-perifericos/README.md",
+              "minutes": 10,
+              "words": 1888
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Ciberseguridad",
+          "path": "11-ciberseguridad",
+          "count": 6,
+          "minutes": 63,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Fundamentos, amenazas y tríada CIA",
+              "path": "11-ciberseguridad/01-fundamentos-amenazas-cia.md",
+              "minutes": 12,
+              "words": 2301
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Endpoint, identidad y cifrado",
+              "path": "11-ciberseguridad/02-endpoint-identidad-cifrado.md",
+              "minutes": 12,
+              "words": 2297
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Incidentes, ransomware y respuesta",
+              "path": "11-ciberseguridad/03-incidentes-ransomware-respuesta.md",
+              "minutes": 10,
+              "words": 1924
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — Marcos, políticas y cumplimiento",
+              "path": "11-ciberseguridad/04-marcos-politicas-cumplimiento.md",
+              "minutes": 13,
+              "words": 2390
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 11 — Línea base, detección y respuesta a incidentes",
+              "path": "11-ciberseguridad/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1475
+            },
+            {
+              "type": "file",
+              "title": "Módulo 11 — Ciberseguridad defensiva para soporte técnico",
+              "path": "11-ciberseguridad/README.md",
+              "minutes": 8,
+              "words": 1591
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Virtualización",
+          "path": "12-virtualizacion",
+          "count": 5,
+          "minutes": 50,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Conceptos, hipervisores y máquinas virtuales",
+              "path": "12-virtualizacion/01-conceptos-hipervisores-vms.md",
+              "minutes": 14,
+              "words": 2685
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Laboratorios, redes, snapshots y administración",
+              "path": "12-virtualizacion/02-laboratorios-redes-snapshots.md",
+              "minutes": 10,
+              "words": 1844
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Docker, contenedores y buenas prácticas",
+              "path": "12-virtualizacion/03-docker-contenedores-buenas-practicas.md",
+              "minutes": 9,
+              "words": 1716
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 12 — Laboratorio virtual de Andes con AD, DNS, DHCP y Docker",
+              "path": "12-virtualizacion/LABORATORIO.md",
+              "minutes": 6,
+              "words": 1203
+            },
+            {
+              "type": "file",
+              "title": "Módulo 12 — Virtualización",
+              "path": "12-virtualizacion/README.md",
+              "minutes": 11,
+              "words": 2013
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Servidores respaldos",
+          "path": "13-servidores-respaldos",
+          "count": 5,
+          "minutes": 52,
+          "children": [
+            {
+              "type": "file",
+              "title": "01 — Almacenamiento empresarial: servidores, RAID, NAS y SAN",
+              "path": "13-servidores-respaldos/01-almacenamiento-raid-nas-san.md",
+              "minutes": 12,
+              "words": 2343
+            },
+            {
+              "type": "file",
+              "title": "02 — Respaldos: tipos, regla 3-2-1 y retención",
+              "path": "13-servidores-respaldos/02-respaldos-321-tipos-retencion.md",
+              "minutes": 12,
+              "words": 2283
+            },
+            {
+              "type": "file",
+              "title": "03 — Recuperación ante desastres, RPO/RTO y continuidad",
+              "path": "13-servidores-respaldos/03-dr-rpo-rto-continuidad.md",
+              "minutes": 11,
+              "words": 2086
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 13 — Servidor de archivos, RAID, cuotas y restauración",
+              "path": "13-servidores-respaldos/LABORATORIO.md",
+              "minutes": 6,
+              "words": 1053
+            },
+            {
+              "type": "file",
+              "title": "Módulo 13 — Servidores, almacenamiento y respaldos",
+              "path": "13-servidores-respaldos/README.md",
+              "minutes": 11,
+              "words": 2063
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Cloud computing",
+          "path": "14-cloud-computing",
+          "count": 6,
+          "minutes": 58,
+          "children": [
+            {
+              "type": "file",
+              "title": "01 — Fundamentos, modelos de servicio y regiones",
+              "path": "14-cloud-computing/01-fundamentos-modelos-regiones.md",
+              "minutes": 13,
+              "words": 2460
+            },
+            {
+              "type": "file",
+              "title": "02 — Azure: recursos, redes y máquinas virtuales",
+              "path": "14-cloud-computing/02-azure-recursos-redes.md",
+              "minutes": 7,
+              "words": 1410
+            },
+            {
+              "type": "file",
+              "title": "03 — AWS, GCP y gestión de costos",
+              "path": "14-cloud-computing/03-aws-gcp-costos.md",
+              "minutes": 10,
+              "words": 1981
+            },
+            {
+              "type": "file",
+              "title": "04 — Identidad, integración híbrida e incidencias",
+              "path": "14-cloud-computing/04-identidad-hibrido-incidencias.md",
+              "minutes": 12,
+              "words": 2243
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 14 — Desplegar, verificar y eliminar una carga en Azure",
+              "path": "14-cloud-computing/LABORATORIO.md",
+              "minutes": 6,
+              "words": 1120
+            },
+            {
+              "type": "file",
+              "title": "Módulo 14 — Cloud computing",
+              "path": "14-cloud-computing/README.md",
+              "minutes": 10,
+              "words": 1963
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Powershell automatización",
+          "path": "15-powershell-automatizacion",
+          "count": 6,
+          "minutes": 56,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Fundamentos de PowerShell, pipeline y manejo de errores",
+              "path": "15-powershell-automatizacion/01-fundamentos-powershell-pipeline-errores.md",
+              "minutes": 8,
+              "words": 1575
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Administración del sistema: procesos, servicios, archivos y usuarios locales",
+              "path": "15-powershell-automatizacion/02-administracion-sistema-procesos-servicios.md",
+              "minutes": 8,
+              "words": 1483
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Inventarios, cuentas de Active Directory, CSV e informes",
+              "path": "15-powershell-automatizacion/03-inventarios-ad-csv-informes.md",
+              "minutes": 9,
+              "words": 1737
+            },
+            {
+              "type": "file",
+              "title": "Lección 04 — Tareas programadas, PowerShell Remoting, Bash, Python y automatización responsable",
+              "path": "15-powershell-automatizacion/04-remoting-bash-python-seguridad.md",
+              "minutes": 11,
+              "words": 1998
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 15 — Kit de automatización para soporte TI",
+              "path": "15-powershell-automatizacion/LABORATORIO.md",
+              "minutes": 6,
+              "words": 1220
+            },
+            {
+              "type": "file",
+              "title": "Módulo 15 — PowerShell y automatización para soporte TI",
+              "path": "15-powershell-automatizacion/README.md",
+              "minutes": 14,
+              "words": 2602
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Itil mesa ayuda",
+          "path": "16-itil-mesa-ayuda",
+          "count": 5,
+          "minutes": 59,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — ITSM, ITIL 4, servicios y Service Desk",
+              "path": "16-itil-mesa-ayuda/01-itsm-itil4-servicios.md",
+              "minutes": 13,
+              "words": 2400
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Incidentes, solicitudes, problemas, cambios, SLA y KPI",
+              "path": "16-itil-mesa-ayuda/02-incidentes-solicitudes-problemas-cambios-sla.md",
+              "minutes": 14,
+              "words": 2718
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Herramientas de ticketing, atención al usuario y comunicación",
+              "path": "16-itil-mesa-ayuda/03-herramientas-ticketing-buenas-practicas.md",
+              "minutes": 13,
+              "words": 2390
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 16 — Mesa de ayuda, SLA e indicadores",
+              "path": "16-itil-mesa-ayuda/LABORATORIO.md",
+              "minutes": 7,
+              "words": 1317
+            },
+            {
+              "type": "file",
+              "title": "Módulo 16 — ITIL, ITSM y mesa de ayuda",
+              "path": "16-itil-mesa-ayuda/README.md",
+              "minutes": 12,
+              "words": 2216
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Inventario activos",
+          "path": "17-inventario-activos",
+          "count": 5,
+          "minutes": 71,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Gestión de activos, CMDB y ciclo de vida",
+              "path": "17-inventario-activos/01-gestion-activos-cmdb-ciclo-vida.md",
+              "minutes": 19,
+              "words": 3581
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — Inventario y herramientas: Intune, Snipe-IT y GLPI",
+              "path": "17-inventario-activos/02-inventario-herramientas-intune-snipeit-glpi.md",
+              "minutes": 15,
+              "words": 2761
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Auditoría, baja y protección de datos",
+              "path": "17-inventario-activos/03-auditoria-baja-datos.md",
+              "minutes": 18,
+              "words": 3478
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 17 — Inventario, CMDB, auditoría y baja de activos",
+              "path": "17-inventario-activos/LABORATORIO.md",
+              "minutes": 7,
+              "words": 1249
+            },
+            {
+              "type": "file",
+              "title": "Módulo 17 — Inventario de activos y gestión del ciclo de vida",
+              "path": "17-inventario-activos/README.md",
+              "minutes": 12,
+              "words": 2217
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Monitoreo infraestructura",
+          "path": "18-monitoreo-infraestructura",
+          "count": 5,
+          "minutes": 56,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01 — Fundamentos de monitoreo, métricas y alertas",
+              "path": "18-monitoreo-infraestructura/01-fundamentos-metricas-alertas.md",
+              "minutes": 10,
+              "words": 1837
+            },
+            {
+              "type": "file",
+              "title": "Lección 02 — SNMP, Syslog, Zabbix y PRTG",
+              "path": "18-monitoreo-infraestructura/02-snmp-syslog-zabbix-prtg.md",
+              "minutes": 13,
+              "words": 2468
+            },
+            {
+              "type": "file",
+              "title": "Lección 03 — Grafana, logs, capacidad y administración proactiva",
+              "path": "18-monitoreo-infraestructura/03-grafana-logs-capacidad-proactivo.md",
+              "minutes": 14,
+              "words": 2683
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 18 — Monitoreo con Zabbix, SNMP y Grafana",
+              "path": "18-monitoreo-infraestructura/LABORATORIO.md",
+              "minutes": 10,
+              "words": 1816
+            },
+            {
+              "type": "file",
+              "title": "Módulo 18 — Monitoreo de infraestructura",
+              "path": "18-monitoreo-infraestructura/README.md",
+              "minutes": 9,
+              "words": 1778
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Telefonia colaboración",
+          "path": "19-telefonia-colaboracion",
+          "count": 4,
+          "minutes": 52,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01: VoIP, SIP y QoS",
+              "path": "19-telefonia-colaboracion/01-voip-sip-qos.md",
+              "minutes": 16,
+              "words": 3121
+            },
+            {
+              "type": "file",
+              "title": "Lección 02: Videoconferencia, salas y equipos AV",
+              "path": "19-telefonia-colaboracion/02-videoconferencia-salas-av.md",
+              "minutes": 14,
+              "words": 2679
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 19: telefonía IP y sala de colaboración",
+              "path": "19-telefonia-colaboracion/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1570
+            },
+            {
+              "type": "file",
+              "title": "Módulo 19: Telefonía IP y colaboración",
+              "path": "19-telefonia-colaboracion/README.md",
+              "minutes": 14,
+              "words": 2625
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Documentación tecnica",
+          "path": "20-documentacion-tecnica",
+          "count": 5,
+          "minutes": 51,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01: Documentación, diagramas e inventarios",
+              "path": "20-documentacion-tecnica/01-documentacion-diagramas-inventarios.md",
+              "minutes": 12,
+              "words": 2339
+            },
+            {
+              "type": "file",
+              "title": "Lección 02: SOP, Markdown y Mermaid",
+              "path": "20-documentacion-tecnica/02-sop-markdown-mermaid.md",
+              "minutes": 11,
+              "words": 2080
+            },
+            {
+              "type": "file",
+              "title": "Lección 03: Informes, gestión del conocimiento y comunicación",
+              "path": "20-documentacion-tecnica/03-informes-gestion-conocimiento.md",
+              "minutes": 11,
+              "words": 2111
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 20: paquete de documentación técnica",
+              "path": "20-documentacion-tecnica/LABORATORIO.md",
+              "minutes": 6,
+              "words": 1156
+            },
+            {
+              "type": "file",
+              "title": "Módulo 20: Documentación técnica",
+              "path": "20-documentacion-tecnica/README.md",
+              "minutes": 11,
+              "words": 2159
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "name": "Entorno laboral",
+          "path": "21-entorno-laboral",
+          "count": 5,
+          "minutes": 56,
+          "children": [
+            {
+              "type": "file",
+              "title": "Lección 01: Organización de TI, rutinas y sectores",
+              "path": "21-entorno-laboral/01-organizacion-ti-rutinas-sectores.md",
+              "minutes": 14,
+              "words": 2672
+            },
+            {
+              "type": "file",
+              "title": "Lección 02: Proveedores, compras y garantías",
+              "path": "21-entorno-laboral/02-proveedores-compras-garantias.md",
+              "minutes": 11,
+              "words": 2015
+            },
+            {
+              "type": "file",
+              "title": "Lección 03: Empleabilidad, CV, entrevistas y portafolio",
+              "path": "21-entorno-laboral/03-empleabilidad-cv-entrevistas-portafolio.md",
+              "minutes": 12,
+              "words": 2221
+            },
+            {
+              "type": "file",
+              "title": "Laboratorio 21: semana de operación y postulación",
+              "path": "21-entorno-laboral/LABORATORIO.md",
+              "minutes": 8,
+              "words": 1591
+            },
+            {
+              "type": "file",
+              "title": "Módulo 21: Entorno laboral y empleabilidad",
+              "path": "21-entorno-laboral/README.md",
+              "minutes": 11,
+              "words": 2081
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "title": "Entornos de práctica",
+          "path": "ENTORNOS-DE-PRACTICA.md",
+          "minutes": 8,
+          "words": 1443
+        },
+        {
+          "type": "file",
+          "title": "Glosario de términos y acrónimos",
+          "path": "GLOSARIO.md",
+          "minutes": 8,
+          "words": 1580
+        },
+        {
+          "type": "file",
+          "title": "Guía de estilo y estándares del bootcamp",
+          "path": "GUIA-ESTILO.md",
+          "minutes": 4,
+          "words": 826
+        },
+        {
+          "type": "file",
+          "title": "Herramientas del bootcamp",
+          "path": "HERRAMIENTAS.md",
+          "minutes": 6,
+          "words": 1165
+        },
+        {
+          "type": "file",
+          "title": "Índice de laboratorios",
+          "path": "LABORATORIOS.md",
+          "minutes": 5,
+          "words": 859
+        },
+        {
+          "type": "folder",
+          "name": "Proyectos",
+          "path": "proyectos",
+          "count": 20,
+          "minutes": 161,
+          "children": [
+            {
+              "type": "folder",
+              "name": "Proyecto 01 estación trabajo",
+              "path": "proyectos/proyecto-01-estacion-trabajo",
+              "count": 3,
+              "minutes": 35,
+              "children": [
+                {
+                  "type": "file",
+                  "title": "01 — Implementación de la estación de trabajo",
+                  "path": "proyectos/proyecto-01-estacion-trabajo/01-implementacion.md",
+                  "minutes": 14,
+                  "words": 2697
+                },
+                {
+                  "type": "file",
+                  "title": "02 — Validación y entrega de la estación de trabajo",
+                  "path": "proyectos/proyecto-01-estacion-trabajo/02-validacion-entrega.md",
+                  "minutes": 9,
+                  "words": 1648
+                },
+                {
+                  "type": "file",
+                  "title": "Proyecto 01 — Preparación de una estación de trabajo empresarial",
+                  "path": "proyectos/proyecto-01-estacion-trabajo/README.md",
+                  "minutes": 12,
+                  "words": 2225
+                }
+              ]
+            },
+            {
+              "type": "folder",
+              "name": "Proyecto 02 infraestructura windows server",
+              "path": "proyectos/proyecto-02-infraestructura-windows-server",
+              "count": 4,
+              "minutes": 33,
+              "children": [
+                {
+                  "type": "file",
+                  "title": "01 — Arquitectura e instalación de la infraestructura",
+                  "path": "proyectos/proyecto-02-infraestructura-windows-server/01-arquitectura-instalacion.md",
+                  "minutes": 7,
+                  "words": 1329
+                },
+                {
+                  "type": "file",
+                  "title": "02 — Active Directory, DNS, DHCP y GPO",
+                  "path": "proyectos/proyecto-02-infraestructura-windows-server/02-active-directory-dns-dhcp-gpo.md",
+                  "minutes": 8,
+                  "words": 1540
+                },
+                {
+                  "type": "file",
+                  "title": "03 — Validación y documentación de la infraestructura",
+                  "path": "proyectos/proyecto-02-infraestructura-windows-server/03-validacion-documentacion.md",
+                  "minutes": 8,
+                  "words": 1576
+                },
+                {
+                  "type": "file",
+                  "title": "Proyecto 02 — Infraestructura empresarial con Windows Server",
+                  "path": "proyectos/proyecto-02-infraestructura-windows-server/README.md",
+                  "minutes": 10,
+                  "words": 1962
+                }
+              ]
+            },
+            {
+              "type": "folder",
+              "name": "Proyecto 03 mesa ayuda",
+              "path": "proyectos/proyecto-03-mesa-ayuda",
+              "count": 4,
+              "minutes": 35,
+              "children": [
+                {
+                  "type": "file",
+                  "title": "01 — Instalación de GLPI",
+                  "path": "proyectos/proyecto-03-mesa-ayuda/01-instalacion-glpi.md",
+                  "minutes": 6,
+                  "words": 1223
+                },
+                {
+                  "type": "file",
+                  "title": "02 — Operación, SLA y base de conocimiento",
+                  "path": "proyectos/proyecto-03-mesa-ayuda/02-operacion-sla-base-conocimiento.md",
+                  "minutes": 11,
+                  "words": 2131
+                },
+                {
+                  "type": "file",
+                  "title": "03 — Reportes, indicadores y mejora continua",
+                  "path": "proyectos/proyecto-03-mesa-ayuda/03-reportes-mejora.md",
+                  "minutes": 8,
+                  "words": 1510
+                },
+                {
+                  "type": "file",
+                  "title": "Proyecto 03 — Mesa de ayuda con GLPI",
+                  "path": "proyectos/proyecto-03-mesa-ayuda/README.md",
+                  "minutes": 10,
+                  "words": 1888
+                }
+              ]
+            },
+            {
+              "type": "folder",
+              "name": "Proyecto 04 infraestructura integral",
+              "path": "proyectos/proyecto-04-infraestructura-integral",
+              "count": 4,
+              "minutes": 39,
+              "children": [
+                {
+                  "type": "file",
+                  "title": "01 — Arquitectura de red y servidores",
+                  "path": "proyectos/proyecto-04-infraestructura-integral/01-arquitectura-red-servidores.md",
+                  "minutes": 10,
+                  "words": 1896
+                },
+                {
+                  "type": "file",
+                  "title": "02 — Operación, seguridad y respaldo",
+                  "path": "proyectos/proyecto-04-infraestructura-integral/02-operacion-seguridad-respaldo.md",
+                  "minutes": 9,
+                  "words": 1657
+                },
+                {
+                  "type": "file",
+                  "title": "03 — Monitoreo, automatización y documentación",
+                  "path": "proyectos/proyecto-04-infraestructura-integral/03-monitoreo-automatizacion-documentacion.md",
+                  "minutes": 8,
+                  "words": 1442
+                },
+                {
+                  "type": "file",
+                  "title": "Proyecto 04 — Administración integral de infraestructura",
+                  "path": "proyectos/proyecto-04-infraestructura-integral/README.md",
+                  "minutes": 12,
+                  "words": 2205
+                }
+              ]
+            },
+            {
+              "type": "folder",
+              "name": "Proyecto 05 automatización",
+              "path": "proyectos/proyecto-05-automatizacion",
+              "count": 4,
+              "minutes": 17,
+              "children": [
+                {
+                  "type": "file",
+                  "title": "01 — Inventario y reportes",
+                  "path": "proyectos/proyecto-05-automatizacion/01-inventario-reportes.md",
+                  "minutes": 3,
+                  "words": 583
+                },
+                {
+                  "type": "file",
+                  "title": "02 — Administración remota y tareas programadas",
+                  "path": "proyectos/proyecto-05-automatizacion/02-administracion-remota-tareas.md",
+                  "minutes": 4,
+                  "words": 699
+                },
+                {
+                  "type": "file",
+                  "title": "03 — Documentación y validación del kit",
+                  "path": "proyectos/proyecto-05-automatizacion/03-documentacion-validacion.md",
+                  "minutes": 5,
+                  "words": 946
+                },
+                {
+                  "type": "file",
+                  "title": "Proyecto 05 — Automatización y administración remota",
+                  "path": "proyectos/proyecto-05-automatizacion/README.md",
+                  "minutes": 5,
+                  "words": 924
+                }
+              ]
+            },
+            {
+              "type": "file",
+              "title": "Proyectos integradores",
+              "path": "proyectos/README.md",
+              "minutes": 2,
+              "words": 374
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "title": "Referencias oficiales",
+          "path": "REFERENCIAS.md",
+          "minutes": 6,
+          "words": 1120
+        },
+        {
+          "type": "file",
+          "title": "Roadmap de aprendizaje",
+          "path": "ROADMAP.md",
+          "minutes": 5,
+          "words": 864
+        }
+      ]
+    }
+  ]
+}
