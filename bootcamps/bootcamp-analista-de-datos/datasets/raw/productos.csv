@@ -1,0 +1,25 @@
+producto_id,nombre,categoria,subcategoria,precio_lista_pen,costo_unitario_pen,activo,proveedor_id
+PR001,Laptop Pro 14,Tecnología,Laptops,546.0,367.35,Sí,P04
+PR002,Laptop Essential 15,Tecnología,Monitores,351.0,239.09,Sí,P02
+PR003,Monitor 24 Full HD,Tecnología,Accesorios,2237.0,1694.23,Sí,P03
+PR004,Monitor 27 QHD,Tecnología,Redes,1922.0,1481.83,Sí,P02
+PR005,Docking Station USB-C,Tecnología,Laptops,1200.0,880.49,Sí,P05
+PR006,Teclado inalámbrico,Tecnología,Monitores,960.0,745.34,Sí,P02
+PR007,Mouse ergonómico,Tecnología,Accesorios,3845.0,2280.77,No,P01
+PR008,Switch 24 puertos,Tecnología,Redes,1321.0,772.88,Sí,P04
+PR009,Router WiFi 6,Tecnología,Laptops,2822.0,2068.94,Sí,P04
+PR010,Silla ergonómica,Mobiliario,Escritorios,2181.0,1376.59,Sí,P04
+PR011,Silla operativa,Mobiliario,Archivadores,1376.0,982.55,Sí,P03
+PR012,Escritorio ejecutivo 1.6 m,Mobiliario,Salas de espera,2378.0,1210.2,Sí,P03
+PR013,Escritorio operativo 1.2 m,Mobiliario,Sillas,2595.0,1275.11,Sí,P01
+PR014,Archivador metálico,Mobiliario,Escritorios,1432.0,732.83,Sí,P01
+PR015,Sofá modular 3 cuerpos,Mobiliario,Archivadores,1977.0,1259.56,Sí,P05
+PR016,Papel bond A4 80 g,Insumos,Papelería,98.0,68.31,Sí,P05
+PR017,Tóner negro,Insumos,Limpieza,148.0,105.94,Sí,P05
+PR018,Detergente industrial,Insumos,Seguridad industrial,99.0,72.19,No,P04
+PR019,Guantes de seguridad,Insumos,Papelería,72.0,48.85,Sí,P05
+PR020,Casco de protección,Insumos,Limpieza,71.0,53.17,Sí,P03
+PR021,Soporte técnico mensual,Servicios,Capacitación,5629.0,2228.25,Sí,P03
+PR022,Implementación de red,Servicios,Soporte técnico,7813.0,4622.53,Sí,P04
+PR023,Capacitación Power BI,Servicios,Implementación,1529.0,687.65,Sí,P03
+PR024,Mantenimiento preventivo,Servicios,Capacitación,2724.0,1463.73,Sí,P04

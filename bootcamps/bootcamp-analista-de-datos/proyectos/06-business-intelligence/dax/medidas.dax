@@ -1,0 +1,384 @@
+// ============================================================================
+// PROYECTO 06 · MEDIDAS DAX DEL MODELO SEMÁNTICO
+// Andes Retail Perú S.A.C. · Power BI Desktop / Service
+// ----------------------------------------------------------------------------
+// Requisitos:
+//   - dim_tiempo marcada como tabla de fechas con dim_tiempo[fecha].
+//   - Relaciones 1:* desde dimensiones hacia hechos (ver docs/modelo-semantico.md).
+//   - Formato regional es-PE; moneda PEN; separador de listas según configuración.
+//
+// Convenciones:
+//   - Nombres en español y sin prefijos innecesarios.
+//   - DIVIDE en lugar de "/" para evitar errores de división por cero.
+//   - Cada medida documenta su grano y su límite.
+// ============================================================================
+
+
+// ============================================================================
+// 1. VENTAS Y MARGEN
+// ============================================================================
+
+// Suma de la venta neta (precio × cantidad − descuento) en el contexto de filtro.
+Ventas netas =
+SUM ( fact_ventas[venta_neta_pen] )
+
+// Margen bruto en soles. No descuenta gastos operativos.
+Margen bruto =
+SUM ( fact_ventas[margen_bruto_pen] )
+
+// Porcentaje de margen bruto sobre ventas netas.
+Margen % =
+DIVIDE ( [Margen bruto], [Ventas netas] )
+
+//Órdenes distintas. Una orden puede tener varias líneas.
+Órdenes =
+DISTINCTCOUNT ( fact_ventas[venta_id] )
+
+// Clientes con al menos una compra en el periodo filtrado.
+Clientes activos =
+DISTINCTCOUNT ( fact_ventas[cliente_key] )
+
+// Unidades vendidas. No equivale a unidades producidas ni disponibles.
+Unidades =
+SUM ( fact_ventas[cantidad] )
+
+// Ingreso promedio por orden.
+Ticket promedio =
+DIVIDE ( [Ventas netas], [Órdenes] )
+
+// Ingreso promedio por cliente activo.
+Ventas por cliente =
+DIVIDE ( [Ventas netas], [Clientes activos] )
+
+// Precio neto promedio por unidad (incluye efecto de descuento y mix).
+Precio promedio por unidad =
+DIVIDE ( [Ventas netas], [Unidades] )
+
+// Margen bruto promedio por unidad.
+Margen por unidad =
+DIVIDE ( [Margen bruto], [Unidades] )
+
+// Descuento promedio ponderado por venta neta.
+Descuento promedio ponderado =
+DIVIDE (
+    SUMX (
+        fact_ventas,
+        fact_ventas[descuento_pct] * fact_ventas[venta_neta_pen]
+    ),
+    [Ventas netas]
+)
+
+// Clientes que hicieron más de una orden en el contexto actual.
+Clientes recurrentes =
+COUNTROWS (
+    FILTER (
+        VALUES ( fact_ventas[cliente_key] ),
+        CALCULATE ( DISTINCTCOUNT ( fact_ventas[venta_id] ) ) > 1
+    )
+)
+
+// Proporción de clientes recurrentes sobre clientes activos.
+% Clientes recurrentes =
+DIVIDE ( [Clientes recurrentes], [Clientes activos] )
+
+
+// ============================================================================
+// 2. INTELIGENCIA DE TIEMPO
+// ============================================================================
+
+// Ventas acumuladas del año hasta la fecha visible.
+Ventas YTD =
+TOTALYTD ( [Ventas netas], dim_tiempo[fecha] )
+
+// Ventas del mismo periodo del año anterior.
+Ventas LY =
+CALCULATE (
+    [Ventas netas],
+    SAMEPERIODLASTYEAR ( dim_tiempo[fecha] )
+)
+
+// Variación porcentual contra el mismo periodo del año anterior.
+Var YoY % =
+DIVIDE ( [Ventas netas] - [Ventas LY], [Ventas LY] )
+
+// Margen acumulado del año.
+Margen YTD =
+TOTALYTD ( [Margen bruto], dim_tiempo[fecha] )
+
+// Ventas YTD del año anterior, comparable contra [Ventas YTD].
+Ventas YTD LY =
+CALCULATE (
+    [Ventas YTD],
+    SAMEPERIODLASTYEAR ( dim_tiempo[fecha] )
+)
+
+// Variación YTD contra el mismo tramo del año anterior.
+Var YTD vs LY % =
+DIVIDE ( [Ventas YTD] - [Ventas YTD LY], [Ventas YTD LY] )
+
+// Variación mes a mes.
+Var MoM % =
+VAR VentasMesAnterior =
+    CALCULATE (
+        [Ventas netas],
+        DATEADD ( dim_tiempo[fecha], -1, MONTH )
+    )
+RETURN
+    DIVIDE ( [Ventas netas] - VentasMesAnterior, VentasMesAnterior )
+
+// Ventas de los últimos tres meses desde la última fecha visible.
+Ventas 3M =
+CALCULATE (
+    [Ventas netas],
+    DATESINPERIOD (
+        dim_tiempo[fecha],
+        MAX ( dim_tiempo[fecha] ),
+        -3,
+        MONTH
+    )
+)
+
+// Ventas de los últimos doce meses desde la última fecha visible.
+Ventas 12M =
+CALCULATE (
+    [Ventas netas],
+    DATESINPERIOD (
+        dim_tiempo[fecha],
+        MAX ( dim_tiempo[fecha] ),
+        -12,
+        MONTH
+    )
+)
+
+// Acumulado de ventas desde el inicio del periodo seleccionado.
+Ventas acumuladas =
+CALCULATE (
+    [Ventas netas],
+    FILTER (
+        ALLSELECTED ( dim_tiempo[fecha] ),
+        dim_tiempo[fecha] <= MAX ( dim_tiempo[fecha] )
+    )
+)
+
+// Promedio mensual de ventas en el periodo seleccionado.
+Ventas promedio mensual =
+AVERAGEX (
+    VALUES ( dim_tiempo[anio_mes] ),
+    [Ventas netas]
+)
+
+
+// ============================================================================
+// 3. CLIENTES Y CONCENTRACIÓN
+// ============================================================================
+
+// Ranking de clientes por ventas dentro del contexto seleccionado.
+Ranking cliente =
+RANKX (
+    ALLSELECTED ( dim_cliente[nombre] ),
+    [Ventas netas],
+    ,
+    DESC,
+    DENSE
+)
+
+// Participación del cliente sobre el total visible.
+Participación cliente % =
+DIVIDE (
+    [Ventas netas],
+    CALCULATE ( [Ventas netas], ALLSELECTED ( dim_cliente ) )
+)
+
+// Ventas de los 10 clientes principales.
+Ventas top 10 clientes =
+CALCULATE (
+    [Ventas netas],
+    TOPN (
+        10,
+        ALLSELECTED ( dim_cliente[nombre] ),
+        [Ventas netas],
+        DESC
+    )
+)
+
+// Concentración del top 10 sobre el total visible.
+% Top 10 clientes =
+DIVIDE (
+    [Ventas top 10 clientes],
+    CALCULATE ( [Ventas netas], ALLSELECTED ( dim_cliente ) )
+)
+
+// Cantidad de clientes distintos en la dimensión (no solo compradores).
+Clientes en cartera =
+DISTINCTCOUNT ( dim_cliente[cliente_key] )
+
+// Cobertura: clientes con compra sobre clientes en cartera.
+% Cobertura de cartera =
+DIVIDE ( [Clientes activos], [Clientes en cartera] )
+
+
+// ============================================================================
+// 4. PRODUCTOS
+// ============================================================================
+
+// Ranking de productos por ventas.
+Ranking producto =
+RANKX (
+    ALLSELECTED ( dim_producto[nombre] ),
+    [Ventas netas],
+    ,
+    DESC,
+    DENSE
+)
+
+// Participación del producto o categoría en el contexto actual.
+Participación producto % =
+DIVIDE (
+    [Ventas netas],
+    CALCULATE ( [Ventas netas], ALLSELECTED ( dim_producto ) )
+)
+
+// Ventas de los 10 productos principales.
+Ventas top 10 productos =
+CALCULATE (
+    [Ventas netas],
+    TOPN (
+        10,
+        ALLSELECTED ( dim_producto[nombre] ),
+        [Ventas netas],
+        DESC
+    )
+)
+
+// Concentración del top 10 de productos.
+% Top 10 productos =
+DIVIDE (
+    [Ventas top 10 productos],
+    CALCULATE ( [Ventas netas], ALLSELECTED ( dim_producto ) )
+)
+
+// Margen de la categoría seleccionada.
+Margen categoría % =
+DIVIDE (
+    CALCULATE ( [Margen bruto], ALLSELECTED ( dim_producto[categoria] ) ),
+    CALCULATE ( [Ventas netas], ALLSELECTED ( dim_producto[categoria] ) )
+)
+
+
+// ============================================================================
+// 5. PRESUPUESTO Y GASTO
+// ============================================================================
+
+// Presupuesto aprobado en el contexto de año, mes, área y cuenta.
+Presupuesto =
+SUM ( fact_presupuesto[presupuesto_pen] )
+
+// Gasto real devengado. No es flujo de caja.
+Gasto real =
+SUM ( fact_gastos[monto_pen] )
+
+// Ejecución presupuestal: 100 % significa gastar exactamente lo presupuestado.
+Ejecución % =
+DIVIDE ( [Gasto real], [Presupuesto] )
+
+// Desviación absoluta. Positiva = sobreejecución; negativa = subejecución.
+Desviación =
+[Gasto real] - [Presupuesto]
+
+// Desviación relativa sobre el presupuesto.
+Desviación % =
+DIVIDE ( [Desviación], [Presupuesto] )
+
+// Semáforo de ejecución con umbrales explícitos.
+Semáforo ejecución =
+SWITCH (
+    TRUE (),
+    [Presupuesto] = BLANK (), "Sin presupuesto",
+    [Ejecución %] > 1, "Sobre presupuesto",
+    [Ejecución %] >= 0.95, "En rango",
+    "Subejecución"
+)
+
+// Resultado operativo simplificado: margen bruto menos gasto real.
+// ADVERTENCIA: en este dataset sintético el gasto no está calibrado con el
+// margen; el resultado no debe usarse para concluir rentabilidad real.
+Resultado operativo =
+[Margen bruto] - [Gasto real]
+
+// Etiqueta de advertencia para el tablero financiero.
+Advertencia resultado =
+"No interpretable: el gasto sintético no está calibrado con la escala de ventas"
+
+// Participación del área en el gasto total.
+Participación gasto área % =
+DIVIDE (
+    [Gasto real],
+    CALCULATE ( [Gasto real], ALLSELECTED ( dim_area ) )
+)
+
+
+// ============================================================================
+// 6. INVENTARIO (CON ADVERTENCIA)
+// ============================================================================
+
+// Movimientos registrados. No es stock.
+Movimientos inventario =
+COUNTROWS ( fact_inventario )
+
+// Balance de movimientos: entradas − salidas + ajustes.
+// No es stock real: falta inventario inicial y conteo físico.
+Balance movimientos =
+SUM ( fact_inventario[cantidad] )
+
+// Valor de las salidas al costo del maestro.
+Valor salidas inventario =
+CALCULATE (
+    SUM ( fact_inventario[valor_movimiento_pen] ),
+    fact_inventario[tipo_movimiento] = "Salida"
+)
+
+// Alerta visible en el tablero de operaciones.
+Alerta stock =
+"Stock no calculable: falta inventario inicial y conteo físico"
+
+
+// ============================================================================
+// 7. SEGURIDAD A NIVEL DE FILA (RLS)
+// ============================================================================
+// Tabla auxiliar en el modelo: seguridad_usuario[email, rol, departamento, activo].
+// No se relaciona con dim_cliente; se consulta en la expresión de rol.
+//
+// Rol: "Comercial por departamento"
+// Se aplica sobre dim_cliente. El filtro se propaga a fact_ventas.
+//
+// Expresión:
+//
+// VAR Usuario = USERPRINCIPALNAME ()
+// VAR Registro =
+//     FILTER (
+//         seguridad_usuario,
+//         seguridad_usuario[email] = Usuario
+//             && seguridad_usuario[activo] = TRUE ()
+//     )
+// VAR Departamento = MAXX ( Registro, seguridad_usuario[departamento] )
+// VAR AccesoTotal =
+//     COUNTROWS (
+//         FILTER ( Registro, ISBLANK ( seguridad_usuario[departamento] ) )
+//     ) > 0
+// RETURN
+//     AccesoTotal || dim_cliente[departamento] = Departamento
+//
+// Roles de ejemplo:
+//   - Gerencia y Finanzas: departamento vacío => acceso total.
+//   - Comercial Lima: ve solo Lima.
+//   - Comercial Arequipa: ve solo Arequipa.
+//   - Usuario no registrado: no ve filas (fail closed).
+//
+// Validación:
+//   1. Modelado > Ver como rol > Comercial por departamento.
+//   2. Verificar que el total de ventas cambie según el usuario.
+//   3. Probar un usuario inexistente: debe ver cero filas.
+//   4. Publicar y asignar roles en Power BI Service.
+//
+// Limitación: RLS no protege archivos exportados ni capturas de pantalla.
+// Acompañar con gobierno, permisos de workspace y capacitación.

@@ -1,0 +1,46 @@
+# Bootcamp Analista de Datos — dependencias de Python
+# Instalación recomendada:
+#   python -m venv .venv
+#   .venv\Scripts\activate        (Windows)
+#   source .venv/bin/activate     (macOS/Linux)
+#   pip install -r requirements.txt
+#
+# Versiones mínimas compatibles con Python 3.11+. No se fijan versiones
+# exactas para evitar conflictos con el entorno del estudiante; registra
+# las versiones que uses en tu README (pip freeze).
+
+# Análisis de datos
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+
+# Visualización
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+
+# Estadística y modelos
+scipy>=1.12,<2.0
+statsmodels>=0.14,<1.0
+scikit-learn>=1.4,<2.0
+
+# Excel y archivos
+openpyxl>=3.1,<4.0
+XlsxWriter>=3.2,<4.0
+pyarrow>=15.0
+
+# APIs y web
+requests>=2.31,<3.0
+
+# Bases de datos
+SQLAlchemy>=2.0,<3.0
+psycopg2-binary>=2.9,<3.0
+
+# Utilidades
+python-dotenv>=1.0,<2.0
+tabulate>=0.9,<1.0
+
+# Notebooks (opcional; pesado)
+jupyterlab>=4.0,<5.0
+ipykernel>=6.29,<7.0
+
+# Testing y calidad (opcional)
+pytest>=8.0,<9.0

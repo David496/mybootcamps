@@ -1,0 +1,6 @@
+proveedor_id,razon_social,categoria,lead_time_dias,activo
+P01,Andes Suministros,Insumos,7,Sí
+P02,TecnoPerú Distribuciones,Tecnología,10,Sí
+P03,Muebles del Sur,Mobiliario,14,Sí
+P04,Servicios Integrales Lima,Servicios,5,Sí
+P05,Importadora Pacífico,Tecnología,21,Sí

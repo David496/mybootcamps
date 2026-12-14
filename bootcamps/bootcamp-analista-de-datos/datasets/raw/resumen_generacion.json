@@ -1,0 +1,22 @@
+{
+  "semilla": 20261212,
+  "fecha_generacion": "2026-12-12",
+  "filas": {
+    "clientes": 80,
+    "productos": 24,
+    "vendedores": 6,
+    "proveedores": 5,
+    "ventas": 6500,
+    "presupuesto": 700,
+    "gastos": 700,
+    "inventario_movimientos": 1800,
+    "campanias_marketing": 24
+  },
+  "ventas": {
+    "fecha_min": "2024-01-01",
+    "fecha_max": "2026-11-30",
+    "venta_neta_total_pen": 40550916.45,
+    "margen_bruto_total_pen": 14007125.3
+  },
+  "nota": "Datos 100% sintéticos, reproducibles con la semilla indicada."
+}

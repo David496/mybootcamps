@@ -1,0 +1,81 @@
+cliente_id,nombre,segmento,ciudad,departamento,fecha_alta,canal_adquisicion,email,telefono
+C001,Cliente Sintético 001,Corporativo,San Isidro,Lima,2022-11-19,Fuerza de ventas,cliente001@example.com,995717394
+C002,Cliente Sintético 002,Corporativo,Arequipa,Arequipa,2024-01-21,Fuerza de ventas,cliente002@example.com,941126329
+C003,Cliente Sintético 003,Retail,Wanchaq,Cusco,2024-02-10,Campaña,cliente003@example.com,988291987
+C004,Cliente Sintético 004,Pyme,Surco,Lima,2024-10-03,Fuerza de ventas,cliente004@example.com,998577048
+C005,Cliente Sintético 005,Corporativo,San Isidro,Lima,2022-07-14,Orgánico,cliente005@example.com,999293142
+C006,Cliente Sintético 006,Corporativo,Arequipa,Arequipa,2024-02-10,Referido,cliente006@example.com,929215817
+C007,Cliente Sintético 007,Corporativo,Cusco,Cusco,2022-01-26,Orgánico,cliente007@example.com,944909906
+C008,Cliente Sintético 008,Pyme,Surco,Lima,2025-06-04,Campaña,cliente008@example.com,978412968
+C009,Cliente Sintético 009,Pyme,Arequipa,Arequipa,2023-12-22,Referido,cliente009@example.com,946055082
+C010,Cliente Sintético 010,Pyme,Víctor Larco,La Libertad,2025-09-14,Referido,cliente010@example.com,938234949
+C011,Cliente Sintético 011,Corporativo,Lima,Lima,2024-01-13,Campaña,cliente011@example.com,947080042
+C012,Cliente Sintético 012,Retail,San Isidro,Lima,2024-01-29,Referido,cliente012@example.com,970502524
+C013,Cliente Sintético 013,Retail,Huancayo,Junín,2025-01-25,Campaña,cliente013@example.com,921947582
+C014,Cliente Sintético 014,Retail,Callao,Lima,2025-11-30,Campaña,cliente014@example.com,938030875
+C015,Cliente Sintético 015,Pyme,San Isidro,Lima,2023-05-13,Orgánico,cliente015@example.com,978355383
+C016,Cliente Sintético 016,Pyme,Miraflores,Lima,2025-11-13,Referido,cliente016@example.com,939746685
+C017,Cliente Sintético 017,Pyme,Cayma,Arequipa,2023-07-01,Campaña,cliente017@example.com,952369167
+C018,Cliente Sintético 018,Pyme,Surco,Lima,2025-09-07,Campaña,cliente018@example.com,982250082
+C019,Cliente Sintético 019,Corporativo,Castilla,Piura,2023-08-17,Referido,cliente019@example.com,989186186
+C020,Cliente Sintético 020,Retail,Lima,Lima,2025-12-24,Referido,cliente020@example.com,935041418
+C021,Cliente Sintético 021,Corporativo,San Isidro,Lima,2025-01-31,Referido,cliente021@example.com,953570212
+C022,Cliente Sintético 022,Pyme,Lima,Lima,2025-05-21,Fuerza de ventas,cliente022@example.com,958790258
+C023,Cliente Sintético 023,Corporativo,Piura,Piura,2023-03-23,Campaña,cliente023@example.com,938142321
+C024,Cliente Sintético 024,Retail,Castilla,Piura,2024-10-29,Referido,cliente024@example.com,971984370
+C025,Cliente Sintético 025,Retail,Wanchaq,Cusco,2025-05-20,Campaña,cliente025@example.com,976205261
+C026,Cliente Sintético 026,Retail,Cayma,Arequipa,2024-05-29,Fuerza de ventas,cliente026@example.com,930274392
+C027,Cliente Sintético 027,Pyme,Piura,Piura,2024-04-04,Referido,cliente027@example.com,926538628
+C028,Cliente Sintético 028,Corporativo,Surco,Lima,2023-11-15,Campaña,cliente028@example.com,971987426
+C029,Cliente Sintético 029,Pyme,Callao,Lima,2022-05-24,Orgánico,cliente029@example.com,972867412
+C030,Cliente Sintético 030,Pyme,Castilla,Piura,2022-05-01,Orgánico,cliente030@example.com,989418109
+C031,Cliente Sintético 031,Retail,Cayma,Arequipa,2022-03-13,Campaña,cliente031@example.com,928939450
+C032,Cliente Sintético 032,Corporativo,San Isidro,Lima,2024-11-26,Campaña,cliente032@example.com,988990592
+C033,Cliente Sintético 033,Corporativo,Surco,Lima,2025-04-15,Orgánico,cliente033@example.com,943774148
+C034,Cliente Sintético 034,Pyme,Huancayo,Junín,2022-03-05,Fuerza de ventas,cliente034@example.com,984477162
+C035,Cliente Sintético 035,Corporativo,Víctor Larco,La Libertad,2023-07-02,Referido,cliente035@example.com,934621662
+C036,Cliente Sintético 036,Pyme,Wanchaq,Cusco,2025-02-05,Campaña,cliente036@example.com,941777612
+C037,Cliente Sintético 037,Corporativo,Cusco,Cusco,2022-10-11,Fuerza de ventas,cliente037@example.com,926430278
+C038,Cliente Sintético 038,Pyme,Callao,Lima,2023-01-20,Referido,cliente038@example.com,963849484
+C039,Cliente Sintético 039,Pyme,Trujillo,La Libertad,2022-06-08,Fuerza de ventas,cliente039@example.com,943601907
+C040,Cliente Sintético 040,Retail,Trujillo,La Libertad,2025-05-20,Fuerza de ventas,cliente040@example.com,991940144
+C041,Cliente Sintético 041,Pyme,Surco,Lima,2022-05-29,Fuerza de ventas,cliente041@example.com,962036811
+C042,Cliente Sintético 042,Pyme,Miraflores,Lima,2024-08-28,Orgánico,cliente042@example.com,981171678
+C043,Cliente Sintético 043,Corporativo,Castilla,Piura,2022-06-17,Fuerza de ventas,cliente043@example.com,954571626
+C044,Cliente Sintético 044,Corporativo,Castilla,Piura,2024-02-17,Campaña,cliente044@example.com,975294461
+C045,Cliente Sintético 045,Corporativo,Surco,Lima,2022-02-18,Campaña,cliente045@example.com,943562042
+C046,Cliente Sintético 046,Pyme,Callao,Lima,2025-08-17,Fuerza de ventas,cliente046@example.com,969086038
+C047,Cliente Sintético 047,Pyme,Trujillo,La Libertad,2025-09-15,Campaña,cliente047@example.com,910556373
+C048,Cliente Sintético 048,Pyme,Piura,Piura,2023-10-06,Orgánico,cliente048@example.com,992048290
+C049,Cliente Sintético 049,Retail,Miraflores,Lima,2024-04-26,Referido,cliente049@example.com,913363017
+C050,Cliente Sintético 050,Corporativo,El Tambo,Junín,2025-04-06,Campaña,cliente050@example.com,988324392
+C051,Cliente Sintético 051,Retail,San Isidro,Lima,2025-04-09,Fuerza de ventas,cliente051@example.com,948621513
+C052,Cliente Sintético 052,Pyme,Surco,Lima,2025-04-22,Orgánico,cliente052@example.com,994907872
+C053,Cliente Sintético 053,Retail,Castilla,Piura,2022-11-05,Fuerza de ventas,cliente053@example.com,992018788
+C054,Cliente Sintético 054,Pyme,Miraflores,Lima,2022-10-09,Orgánico,cliente054@example.com,927279654
+C055,Cliente Sintético 055,Corporativo,Lima,Lima,2025-04-12,Referido,cliente055@example.com,915483944
+C056,Cliente Sintético 056,Corporativo,Cayma,Arequipa,2023-07-11,Referido,cliente056@example.com,995032797
+C057,Cliente Sintético 057,Corporativo,Arequipa,Arequipa,2022-04-04,Campaña,cliente057@example.com,992863598
+C058,Cliente Sintético 058,Corporativo,Miraflores,Lima,2025-05-04,Orgánico,cliente058@example.com,994526407
+C059,Cliente Sintético 059,Pyme,Castilla,Piura,2025-05-30,Orgánico,cliente059@example.com,941159313
+C060,Cliente Sintético 060,Pyme,Cusco,Cusco,2022-03-04,Campaña,cliente060@example.com,912404204
+C061,Cliente Sintético 061,Pyme,Castilla,Piura,2022-03-26,Campaña,cliente061@example.com,988330728
+C062,Cliente Sintético 062,Corporativo,Castilla,Piura,2025-02-22,Fuerza de ventas,cliente062@example.com,964387427
+C063,Cliente Sintético 063,Corporativo,Huancayo,Junín,2023-01-19,Campaña,cliente063@example.com,913109560
+C064,Cliente Sintético 064,Pyme,Miraflores,Lima,2025-07-24,Orgánico,cliente064@example.com,917797586
+C065,Cliente Sintético 065,Retail,Trujillo,La Libertad,2025-08-29,Referido,cliente065@example.com,944071069
+C066,Cliente Sintético 066,Retail,Lima,Lima,2022-04-07,Campaña,cliente066@example.com,998286018
+C067,Cliente Sintético 067,Corporativo,Callao,Lima,2022-03-13,Referido,cliente067@example.com,962478197
+C068,Cliente Sintético 068,Retail,Trujillo,La Libertad,2022-03-17,Fuerza de ventas,cliente068@example.com,965906208
+C069,Cliente Sintético 069,Pyme,Miraflores,Lima,2025-05-11,Fuerza de ventas,cliente069@example.com,941601572
+C070,Cliente Sintético 070,Corporativo,Cayma,Arequipa,2024-06-19,Fuerza de ventas,cliente070@example.com,973073334
+C071,Cliente Sintético 071,Pyme,San Isidro,Lima,2022-08-23,Campaña,cliente071@example.com,957519837
+C072,Cliente Sintético 072,Retail,Lima,Lima,2025-01-01,Campaña,cliente072@example.com,934647077
+C073,Cliente Sintético 073,Pyme,Callao,Lima,2022-07-15,Campaña,cliente073@example.com,930521326
+C074,Cliente Sintético 074,Pyme,Huancayo,Junín,2023-08-06,Referido,cliente074@example.com,964555030
+C075,Cliente Sintético 075,Pyme,Cayma,Arequipa,2025-02-01,Fuerza de ventas,cliente075@example.com,936333114
+C076,Cliente Sintético 076,Pyme,Callao,Lima,2023-12-22,Fuerza de ventas,cliente076@example.com,962407787
+C077,Cliente Sintético 077,Pyme,Callao,Lima,2022-08-16,Referido,cliente077@example.com,948543726
+C078,Cliente Sintético 078,Corporativo,Surco,Lima,2022-08-31,Orgánico,cliente078@example.com,978192928
+C079,Cliente Sintético 079,Retail,Wanchaq,Cusco,2022-05-28,Campaña,cliente079@example.com,916433548
+C080,Cliente Sintético 080,Pyme,Lima,Lima,2022-01-01,Referido,cliente080@example.com,957484825

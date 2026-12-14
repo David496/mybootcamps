@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "fuente": "API simulada del bootcamp",
+    "generado": "2026-12-12",
+    "moneda": "PEN",
+    "advertencia": "Datos ficticios para prácticas. No usar en producción."
+  },
+  "data": [
+    {
+      "id": "PR001",
+      "name": "Laptop Pro 14",
+      "category": "Tecnología",
+      "price": 546.0,
+      "stock": 28
+    },
+    {
+      "id": "PR002",
+      "name": "Laptop Essential 15",
+      "category": "Tecnología",
+      "price": 351.0,
+      "stock": 17
+    },
+    {
+      "id": "PR003",
+      "name": "Monitor 24 Full HD",
+      "category": "Tecnología",
+      "price": 2237.0,
+      "stock": 49
+    },
+    {
+      "id": "PR004",
+      "name": "Monitor 27 QHD",
+      "category": "Tecnología",
+      "price": 1922.0,
+      "stock": 168
+    },
+    {
+      "id": "PR005",
+      "name": "Docking Station USB-C",
+      "category": "Tecnología",
+      "price": 1200.0,
+      "stock": 15
+    },
+    {
+      "id": "PR006",
+      "name": "Teclado inalámbrico",
+      "category": "Tecnología",
+      "price": 960.0,
+      "stock": 35
+    },
+    {
+      "id": "PR007",
+      "name": "Mouse ergonómico",
+      "category": "Tecnología",
+      "price": 3845.0,
+      "stock": 0
+    },
+    {
+      "id": "PR008",
+      "name": "Switch 24 puertos",
+      "category": "Tecnología",
+      "price": 1321.0,
+      "stock": 102
+    },
+    {
+      "id": "PR009",
+      "name": "Router WiFi 6",
+      "category": "Tecnología",
+      "price": 2822.0,
+      "stock": 64
+    },
+    {
+      "id": "PR010",
+      "name": "Silla ergonómica",
+      "category": "Mobiliario",
+      "price": 2181.0,
+      "stock": 87
+    },
+    {
+      "id": "PR011",
+      "name": "Silla operativa",
+      "category": "Mobiliario",
+      "price": 1376.0,
+      "stock": 51
+    },
+    {
+      "id": "PR012",
+      "name": "Escritorio ejecutivo 1.6 m",
+      "category": "Mobiliario",
+      "price": 2378.0,
+      "stock": 172
+    },
+    {
+      "id": "PR013",
+      "name": "Escritorio operativo 1.2 m",
+      "category": "Mobiliario",
+      "price": 2595.0,
+      "stock": 150
+    },
+    {
+      "id": "PR014",
+      "name": "Archivador metálico",
+      "category": "Mobiliario",
+      "price": 1432.0,
+      "stock": 171
+    },
+    {
+      "id": "PR015",
+      "name": "Sofá modular 3 cuerpos",
+      "category": "Mobiliario",
+      "price": 1977.0,
+      "stock": 172
+    },
+    {
+      "id": "PR016",
+      "name": "Papel bond A4 80 g",
+      "category": "Insumos",
+      "price": 98.0,
+      "stock": 13
+    },
+    {
+      "id": "PR017",
+      "name": "Tóner negro",
+      "category": "Insumos",
+      "price": 148.0,
+      "stock": 28
+    },
+    {
+      "id": "PR018",
+      "name": "Detergente industrial",
+      "category": "Insumos",
+      "price": 99.0,
+      "stock": 138
+    },
+    {
+      "id": "PR019",
+      "name": "Guantes de seguridad",
+      "category": "Insumos",
+      "price": 72.0,
+      "stock": 52
+    },
+    {
+      "id": "PR020",
+      "name": "Casco de protección",
+      "category": "Insumos",
+      "price": 71.0,
+      "stock": 80
+    },
+    {
+      "id": "PR021",
+      "name": "Soporte técnico mensual",
+      "category": "Servicios",
+      "price": 5629.0,
+      "stock": 4
+    },
+    {
+      "id": "PR022",
+      "name": "Implementación de red",
+      "category": "Servicios",
+      "price": 7813.0,
+      "stock": 133
+    },
+    {
+      "id": "PR023",
+      "name": "Capacitación Power BI",
+      "category": "Servicios",
+      "price": 1529.0,
+      "stock": 22
+    },
+    {
+      "id": "PR024",
+      "name": "Mantenimiento preventivo",
+      "category": "Servicios",
+      "price": 2724.0,
+      "stock": 134
+    }
+  ]
+}
